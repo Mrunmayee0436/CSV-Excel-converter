@@ -1,0 +1,6 @@
+2026-07-21 22:15:42,823 - INFO - Program started
+2026-07-21 22:15:42,824 - ERROR - CSV file is empty
+2026-07-21 22:17:21,868 - INFO - Program started
+2026-07-21 22:17:22,135 - INFO - Output saved to output.xlsx
+2026-07-21 22:18:09,077 - INFO - Program started
+2026-07-21 22:18:09,258 - INFO - Output saved to output.xlsx
